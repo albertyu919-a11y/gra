@@ -2,6 +2,10 @@
 
 Full release notes with details on each version: [GitHub Releases](https://github.com/Graphify-Labs/graphify/releases)
 
+## Unreleased
+
+- Fix: **explain** neighbour ranking prefers EXTRACTED edges and lower-degree nodes, so a growing graph's hubs no longer crowd the default top-20 list (#3143).
+
 ## 0.9.135 (2026-12-27)
 
 Adds Blood as a new extractable language. A brand-new extension has no prior cached extractions, so there is no AST cache schema bump and nothing re-extracts on upgrade.
